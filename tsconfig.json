@@ -1,15 +1,17 @@
 {
   "compilerOptions": {
-    "target": "ES2020",
-    "module": "NodeNext",
+    "target": "ES2020", // esma JSda ishlayabmiz
+    "module": "NodeNext", //  commonJS ga ogirish
     "moduleResolution": "NodeNext",
     "rootDir": "./src",
-    "outDir": "./dist",
+    "outDir": "./dist", // ogirilgan JSni qayerga qoshish
     "strict": true,
-    "esModuleInterop": true,
+    "esModuleInterop": true, // configuratsiyalar
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
   },
   "include": ["src/**/*.ts"],
   "exclude": ["node_modules"]
 }
+
+// npm run build
