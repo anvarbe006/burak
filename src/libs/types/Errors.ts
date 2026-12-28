@@ -16,9 +16,8 @@ export enum Message {
   UPDATE_FAILED = "Update is failed!",
 }
 
-class Errors extends Error {
-  public code: HttpCode;
-  public message: Message;
+// class Errors extends Error {
+//   public code: HttpCode;
+//   public message: Message;
 
-  // constructor()
-}
+//   // constructor()
