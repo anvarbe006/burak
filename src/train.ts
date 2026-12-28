@@ -10,3 +10,10 @@ console.log("====================");
 
 - Error handling 
 */
+/**
+   Traditinal Api
+   Rest Api
+   GraphQL Api
+   ...
+
+ */
