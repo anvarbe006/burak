@@ -1,4 +1,4 @@
-console.log("==========.  MIT-O-TASK.  ==========");
+console.log("==========.  MIT-P-TASK.  ==========");
 
 //Shunday function yozing,
 //  u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin.
