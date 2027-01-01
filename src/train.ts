@@ -17,3 +17,10 @@ console.log("====================");
    ...
 
  */
+/**
+   traditional frontend development  =>  BSSR (Admin) =>  EJS
+   modern frontend development       => SPA    =>  REACT
+
+
+
+ */
