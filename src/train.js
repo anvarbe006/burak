@@ -1,22 +1,13 @@
-console.log("==========.  MIT-P-TASK.  ==========");
+console.log("==========.  MIT-Q-TASK.  ==========");
 
-//Shunday function yozing,
-//  u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin.
-//  MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
+// Shunday function yozing,
+// u 2 ta parametrgga ega bolib birinchisi object, ikkinchisi string.
+// Agar string parametr objectni propertysi bolsa true bolmasa false qaytarsin.
+// MASALAN: hasProperty({name: "BMW", model: "M3"}, "model") return true;
+// hasProperty({name: "BMW", model: "M3"}, "year") return false.
 
-//.        gurux project
-
-function objectToArray(object) {
-  const result = [];
-
-  for (const kalit of Object.keys(object)) {
-    const qiymat = object[kalit];
-    result.push([kalit, qiymat]);
-  }
-
-  return result;
+function hasProperty(card, lable) {
+  return lable in card; // in tekshiryabdi cardda labellar borligini bolsa ture beradi yoq bolsa false  (consoledagi guli qavs card{}), (guli qavs ichidagi name:, model:, year: labellar )
 }
 
-const result = objectToArray({ bek: 300, anva: 222 });
-
-console.log(result);
+console.log(hasProperty({ name: "mers", model: "cls", year: "2006" }, "year")); // va biz cardda "year" nomli lable borlini tekshiryabmiz true qaytaradi shunki bor
